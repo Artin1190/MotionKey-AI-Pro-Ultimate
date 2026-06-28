@@ -1,0 +1,28 @@
+{
+  "name": "MotionKey AI Pro Ultimate",
+  "short_name": "MotionKey AI",
+  "description": "AI Animation Recognition Platform",
+  "start_url": "./index.html",
+  "display": "standalone",
+ "display_override":[
+"standalone",
+"window-controls-overlay"
+],
+  "background_color": "#0a0f1f",
+  "theme_color": "#00cfff",
+  "orientation": "portrait",
+ "screenshots":[
+{
+"src":"icon-512.png",
+"sizes":"512x512",
+"type":"image/png"
+}
+],
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
